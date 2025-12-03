@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img , class="img" src="https://images.pexels.com/photos/236047/pexels-photo-236047.jpeg?cs=srgb&dl=ausserorts-bauernhof-bewolkt-236047.jpg&fm=jpg" alt="img" height="300px"><br><br>
+    <button class="btn">hide/show</button>
+    <script>
+        var img = document.querySelector(".img");
+        var btn = document.querySelector(".btn");
+
+        btn.addEventListener('click', ()=>{
+            if(img.style.display = "none"){
+                img.display = "block"
+                sessionStorage.setItem("img","block")
+            }else{
+                img.style.display = "none"
+                 sessionStorage.setItem("img","none")
+            }
+
+        })
+    </script>
+</body>
+</html>
